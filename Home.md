@@ -14,4 +14,4 @@ O OneParams foi feito inicialmente para ser um script simples que seria usado ap
 
 Para usar você primeiro deve instalar o programa, para isso essas [instruções](https://github.com/exebixel/oneparams#instala%C3%A7%C3%A3o).
 
-Agora para maiores detalhes sobre utilização e sobre as capacidades do OneParams, confira o [Guia de usuário](./Guia_Usuario.md).
+Agora para maiores detalhes sobre utilização e sobre as capacidades do OneParams, confira o [Guia de usuário](./Guia_Usuario).
