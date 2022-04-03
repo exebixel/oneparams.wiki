@@ -47,3 +47,45 @@ Isso na verdade é um argumento, mas o importante é que depois dos dados necess
 ```bash
 one serv -l teste@teste.com -e "Teste MMTools" "Downloads/Planilha_Parametrização.xlsx"
 ```
+
+## Parâmetros opcionais 
+
+#### `--filial` ou `-f`
+
+Em casos onde a parametrização foi feita em bases multi-empresas, sera necessário passar o nome da filial,
+caso não seja passado o nome da filial o programa retornará um erro informando que é preciso passar o nome da filial.
+
+```bash
+-f "matriz"
+``` 
+
+Comando completo com filial:
+```bash
+one serv -l teste@teste.com -e "Teste MMTools" -f "matriz" "Downloads/Planilha_Parametrização.xlsx"
+```
+
+#### `--empresa-id` ou `-eid`
+
+Caso seja passado um nome de empresa que retorne mais de uma empresa, seja por que o nome não foi especifico o suficiente ou por que existem 2 empresas com o mesmo nome, nesses casos o OneParams irá lista as empresas retornadas e perguntará qual empresa o usuário quer usar.
+
+```bash
+> one serv -l teste@teste.com -e "barbearia" Barbearia.xlsx
+You need select the company you want to login
+0 - Barbearia MMTools  - id: 3138
+1 - Static Barbearia - Manaíra - id: 4216
+2 - Barbearia Demo - id: 4432
+3 - Cabeleireiros e Barbearia - id: 4440
+Choose the company: 1 
+logging in
+successful login
+```
+
+Porém se o usuário não quiser selecionar a empresa, ele pode passar como parâmetro o id da empresa que deseja usar.
+
+```bash 
+> one serv -l teste@teste.com -e "barbearia" -eid 3138 Barbearia.xlsx
+logging in
+successful login
+```
+
+***Atenção:*** Mesmo passando o id da empresa, ainda é necessário passar o nome da empresa, por motivos de limitações da API do sistema One Lite.
