@@ -89,3 +89,11 @@ successful login
 ```
 
 ***Atenção:*** Mesmo passando o id da empresa, ainda é necessário passar o nome da empresa, por motivos de limitações da API do sistema One Lite.
+
+#### `--password` ou `-p`
+
+Por padrão o OneParams adimite que o login será feito com a senha padrão, caso a senha seja diferente da padrão o usuário deve passar a senha a ser usada no login, ou seja, o usuário deve passar a senha como parâmetro usando o `--password` ou `-p`.
+
+```bash
+-p "MinhaSenha"
+```
