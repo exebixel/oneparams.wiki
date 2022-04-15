@@ -2,6 +2,9 @@
 
 Esse projeto usa a API do sistema [One Beleza Lite](https://onebeleza.com.br/onelite), então o OneParams esta limitado as funcionalidades e regras deste sistema, como vantagem isso traz uma camada a mais de segurança sobre os dados que são inseridos, atualizados e excluídos pelo OneParams por que todas essas mudanças são validadas pela API garantindo que essas estas alterações são minimamente aceitáveis e não irão comprometer a base afetada.
 
+Ainda sobre segurança e validação, caso o OneParams encontre algum problema ou inconsistência na planilha, ele irá mostrar uma mensagem de erro descrevendo o problema, e não irá fazer qualquer alteração na base, até que os problemas sejam corrigidos; em alguns módulos específicos o programa pode tentar corrigir determinados problemas automaticammente (veja o parametro [`--resolve-error`](#resolve-error-ou--e)).
+
+
 ## Módulos
 
 O OneParams é dividido em módulos cada modulo é responsável por alterar um cadastro:
@@ -26,7 +29,6 @@ Nessa parâmetro o EMAIL do administrador da base referente é passado, é neces
 -l teste@teste.com
 ```
 
-
 #### `--empresa` ou `-e`
 
 Aqui é passado o nome da empresa que serão feita as alterações, depois de adicionar esse parâmetro basta passar ENTRE ASPAS o nome da empresa
@@ -48,7 +50,7 @@ Isso na verdade é um argumento, mas o importante é que depois dos dados necess
 one serv -l teste@teste.com -e "Teste MMTools" "Downloads/Planilha_Parametrização.xlsx"
 ```
 
-## Parâmetros opcionais 
+## Parâmetros opcionais de login
 
 #### `--filial` ou `-f`
 
@@ -97,3 +99,14 @@ Por padrão o OneParams adimite que o login será feito com a senha padrão, cas
 ```bash
 -p "MinhaSenha"
 ```
+
+
+## Parâmetros opcionais de alteração
+
+#### `--reset` ou `-R`
+
+#### `--no-warning` ou `-W`
+
+#### `--resolve-error` ou `-E`
+
+#### `--skip` ou `-S`
