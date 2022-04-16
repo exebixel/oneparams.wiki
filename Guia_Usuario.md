@@ -15,7 +15,7 @@ O OneParams é dividido em módulos cada modulo é responsável por alterar um c
  - `comm`: adiciona as comissões padrões de cada colaborador (não tem suporte para comissões diferenciadas)
  - `clis`: para alterar os cadastros de clientes (beta - ainda não terminado)
 
-Também existe o modulo `reset` porem ele é um modulo totalmente a parte, para mais detalhes, [clique aqui](./password_reset).
+Também existe o modulo `reset` porem ele é um modulo totalmente a parte, para mais detalhes, [clique aqui](./Password_Reset).
 
 O nome do modulo é a PRIMEIRA coisa que obrigatoriamente deve ser passada logo anos o nome do comando.
 
