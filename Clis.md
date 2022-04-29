@@ -20,7 +20,7 @@ Na linha de cabeçalho da planilha, serão feitas pesquisas e cada campo lido se
 | `nomeCompleto` | `nome` | Obrigatório, nome não pode ter mais que 50 caracteres |
 | `email` | `email` | Obrigatório, email não pode ter mais que 50 caracteres |
 | `celular` | `celular` | Obrigatório, deve ter entre 8 e 11 caracteres |
-| `cpf` | `cpf` | Não obrigatório, mas se tiver, deve ser um CPF válido |
+| `cpf` | `cpf` | Obrigatório, deve ser um CPF válido |
 | `sexo` | `sexo` | Não obrigatório, opções 'M' ou 'F' |
 | `aniversario` | `aniversario` | Não obrigatório, formatos validos YYYY-MM-DD ou DD/MM/YYY |
 | `cep` | `cep` | Não Obrigatório, deve ter no máximo 50 caracteres |
