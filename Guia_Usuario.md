@@ -33,7 +33,7 @@ Nessa parâmetro o EMAIL do administrador da base referente é passado, é neces
 
 Aqui é passado o nome da empresa que serão feita as alterações, depois de adicionar esse parâmetro basta passar ENTRE ASPAS o nome da empresa
 ```bash
--e "MMTools Barbershop"
+-e "Nome Barbearia"
 ```
 Não é necessário exatamente o nome da empresa, apenas uma palavra chave que retorne apenas o nome da empresa desejada
 
@@ -47,7 +47,7 @@ Isso na verdade é um argumento, mas o importante é que depois dos dados necess
 ### Exemplo do comando básico
 
 ```bash
-one serv -l teste@teste.com -e "Teste MMTools" "Downloads/Planilha_Parametrização.xlsx"
+one serv -l teste@teste.com -e "Nome Barbearia" "Downloads/Planilha_Parametrização.xlsx"
 ```
 
 ## Parâmetros opcionais de login
@@ -63,7 +63,7 @@ caso não seja passado o nome da filial o programa retornará um erro informando
 
 Comando completo com filial:
 ```bash
-one serv -l teste@teste.com -e "Teste MMTools" -f "matriz" "Downloads/Planilha_Parametrização.xlsx"
+one serv -l teste@teste.com -e "Nome Barbearia" -f "matriz" "Downloads/Planilha_Parametrização.xlsx"
 ```
 
 #### `--empresa-id` ou `-eid`
@@ -73,10 +73,10 @@ Caso seja passado um nome de empresa que retorne mais de uma empresa, seja por q
 ```bash
 > one serv -l teste@teste.com -e "barbearia" Barbearia.xlsx
 You need select the company you want to login
-0 - Barbearia MMTools  - id: 3138
-1 - Static Barbearia - Manaíra - id: 4216
-2 - Barbearia Demo - id: 4432
-3 - Cabeleireiros e Barbearia - id: 4440
+0 - ZeZe Barbearia  - id: 888
+1 - Static Schock Barbearia - id: 848
+2 - Barbearia Demo - id: 504
+3 - Salão e Barbearia - id: 245
 Choose the company: 1 
 logging in
 successful login
@@ -85,7 +85,7 @@ successful login
 Porém se o usuário não quiser selecionar a empresa, ele pode passar como parâmetro o id da empresa que deseja usar.
 
 ```bash 
-> one serv -l teste@teste.com -e "barbearia" -eid 3138 Barbearia.xlsx
+> one serv -l teste@teste.com -e "barbearia" -eid 888 Barbearia.xlsx
 logging in
 successful login
 ```
