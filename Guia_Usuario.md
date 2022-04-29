@@ -2,7 +2,7 @@
 
 Esse projeto usa a API do sistema [One Beleza Lite](https://onebeleza.com.br/onelite), então o OneParams esta limitado as funcionalidades e regras deste sistema, como vantagem isso traz uma camada a mais de segurança sobre os dados que são inseridos, atualizados e excluídos pelo OneParams por que todas essas mudanças são validadas pela API garantindo que essas estas alterações são minimamente aceitáveis e não irão comprometer a base afetada.
 
-Ainda sobre segurança e validação, caso o OneParams encontre algum problema ou inconsistência na planilha, ele irá mostrar uma mensagem de erro descrevendo o problema, e não irá fazer qualquer alteração na base, até que os problemas sejam corrigidos; em alguns módulos específicos o programa pode tentar corrigir determinados problemas automaticammente (veja o parametro [`--resolve-error`](#resolve-error-ou--e)).
+Ainda sobre segurança e validação, caso o OneParams encontre algum problema ou inconsistência na planilha, ele irá mostrar uma mensagem de erro descrevendo o problema, e não irá fazer qualquer alteração na base, até que os problemas sejam corrigidos; em alguns módulos específicos o programa pode tentar corrigir determinados problemas automaticammente (veja o parametro [`--resolve-error`](#--resolve-error-ou--e)).
 
 
 ## Módulos
