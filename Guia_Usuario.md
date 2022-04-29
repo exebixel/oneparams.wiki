@@ -132,7 +132,7 @@ one serv -l teste@teste.com -e "nome da barbearia" Barbearia.xlsx -W
 
 Este é um parametro que tentará resolver os erros que o OneParams conseguir encontrar na planilha, porém esse parametro não é capaz de resolver tudo e talvez o tratamento dado para um determinado tipo de erro não seja o mais recomendável para o caso em questão.
 
-Verifique a documentação especifica para cada modulo para saber quais tratamentos estão disponíveis, atualmente esta opção esta disponível apenas para os modulos de cliente (`clis`) e comissões (`comm`).
+Verifique a documentação especifica para cada modulo para saber quais tratamentos estão disponíveis, atualmente esta opção esta disponível apenas para os [módulos de cliente (`clis`)](./Clis#warnings-e-resolução-de-errors) e comissões (`comm`).
 
 ***Atenção:*** Esse parametro pode deletar dados da planilha.
 
@@ -156,3 +156,5 @@ Para redirecionar a saída do comando basta colocar um sinal de maior que (>) se
 ```bash
 one serv -l teste@teste.com -e "nome da barbearia" Barbearia.xlsx > log_serv.txt
 ```
+
+***Atenção:*** É recomandado apenas redirecionar a saída do comando para ter um log de erros, e não para realizar a conversão de dados em si.
