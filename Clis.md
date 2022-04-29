@@ -33,9 +33,9 @@ Na linha de cabeçalho da planilha, serão feitas pesquisas e cada campo lido se
 
 ## Warnings e Resolução de Errors
 
-Lembre-se Warnings (avisos) não são erros, eles não vão te impedir de continuar a importação, mas podem ser úteis para você, caso queira suprimir esses warnings pode usar o parametro [`-W`](Guia_Usuario#no-warning-ou--w).
+Lembre-se Warnings (avisos) não são erros, eles não vão te impedir de continuar a importação, mas podem ser úteis para você, caso queira suprimir esses warnings pode usar o parametro [`-W`](Guia_Usuario#--no-warning-ou--w).
 
-Quanto aos erros, eles sim podem te impedir de continuar a importação, caso queira resolver esses erros pode usar o parametro [`-E`](Guia_Usuario#no-error-ou--e).
+Quanto aos erros, eles sim podem te impedir de continuar a importação, caso queira resolver esses erros pode usar o parametro [`-E`](Guia_Usuario#--resolve-error-ou--e).
 
 ### Dados nulos ou inválidos
 
@@ -43,43 +43,43 @@ Quanto aos erros, eles sim podem te impedir de continuar a importação, caso qu
 
  - Caso o nome do cliente **não for informado** na linha, o programa irá gerar um erro e **não executará a importação**.
 
- - Caso o nome do cliente tenha **mais de 50 caracteres**, o programa ira gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa irá **importar apenas os primeiros 50 caracteres do nome**.
+ - Caso o nome do cliente tenha **mais de 50 caracteres**, o programa ira gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa irá **importar apenas os primeiros 50 caracteres do nome**.
 
 
 #### - Email
 
 - Caso o cliente **não tenha um email** o programa gerará um Warning (aviso) e **irá criar um email automatico para o cadastro**.
 
-- Se o cliente tiver um **email invalido**, o programa gerará um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa irá **gerar um email automatico para o cadastro**.
+- Se o cliente tiver um **email invalido**, o programa gerará um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa irá **gerar um email automatico para o cadastro**.
 
 #### - Celular
 
 - Clientes **sem celular** irão gerar warnings (avisos) e o programa irá usar **"00000000" para o celular**.
 
-- Clientes **com celular invalido** irão gerar erros, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa irá **usar "00000000" para o celular**.
+- Clientes **com celular invalido** irão gerar erros, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa irá **usar "00000000" para o celular**.
 
 #### - CPF
 
-- Caso o cliente tenha **CPF invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará o CPF**.
+- Caso o cliente tenha **CPF invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará o CPF**.
 
 #### - Sexo
 
-- Caso o cliente tenha **sexo invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará o sexo**.
+- Caso o cliente tenha **sexo invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará o sexo**.
 
 ***OBS:*** Sexos validos começam com a letra 'M' ou 'F'
 
 
 #### - Aniversario
 
-- Caso o cliente tenha uma **data de aniversario invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará o aniversario**.
+- Caso o cliente tenha uma **data de aniversario invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará o aniversario**.
 
 ***OBS:*** Formato valido para a data de aniversario são YYYY-MM-DD ou DD/MM/YYYY
 
 #### - Campos de endereço
 
- - Quantos aos campos cep, endereco, bairro, complemento, o programa irá verificar apenas a quantidade maxima de caracteres permitidos para cada campo, caso a **quantidade de caracteres** seja maior que o permitido, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa irá **usar o valor máximo permitido para o campo**.
+ - Quantos aos campos cep, endereco, bairro, complemento, o programa irá verificar apenas a quantidade maxima de caracteres permitidos para cada campo, caso a **quantidade de caracteres** seja maior que o permitido, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa irá **usar o valor máximo permitido para o campo**.
 
- - Quantos ao `numeroEndereco` caso o dado for **invalido** o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará o numero do endereço**.
+ - Quantos ao `numeroEndereco` caso o dado for **invalido** o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará o numero do endereço**.
 
  ***OBS:*** `numeroEndereco` validos são compostos por no **máximo 4 NÚMEROS**.
 
@@ -90,9 +90,9 @@ Para o OneParams pesquisar por uma cidade, é necessário ter o estado referente
 
 - Atualmente são reconhecidos apenas estados brasileiros, podendo ser tanto o nome do estado quanto a sigla.
 
-- Caso o **estado seja invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará a cidade/estado**.
+- Caso o **estado seja invalido**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará a cidade/estado**.
 
-- Caso a **cidade não for encontrada**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#no-error-ou--e) o programa **não adicionará a cidade/estado**.
+- Caso a **cidade não for encontrada**, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará a cidade/estado**.
 
 
 ### Duplicações de dados na planilha
