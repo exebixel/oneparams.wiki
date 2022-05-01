@@ -97,20 +97,52 @@ Para o OneParams pesquisar por uma cidade, é necessário ter o estado referente
 
 ### Duplicações de dados na planilha
 
-Ainda em desenvolvimento.
+Certos campos na planilha devem ser unicos para que a conversão seja feita corretamente, estes campos estão listados abaixo bem como as possíveis soluções que o OneParams pode te oferecer em caso de duplicidade.
+
+Lembrando que na analize de duplicação são considerados apenas os registros que possuem algum diferente de **NULO**, ou seja, se o campo estiver vazio, não será considerado como duplicado.
 
 #### - Nome
-Ainda em desenvolvimento.
+
+O conversor NÂO PERMITE nomes EXATAMENTE IGUAIS na planilha, caso encontre um nome igual, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **adicionará apenas o ultimo registro com o mesmo nome**.
+
+Isso é feito para evitar duplicações de cadastros e para manter o funcionamento correto do OneParams e menter a integridade dos dados.
 
 #### - Email
-Ainda em desenvolvimento.
+
+Caso dois registros tenham um mesmo email, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **adicionará apenas o ultimo registro com o mesmo email**.
 
 #### - CPF
-Ainda em desenvolvimento.
+
+Caso dois registros tenham o mesmo CPF, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **adicionará apenas o ultimo registro com o mesmo CPF**.
 
 #### - Celular
-Ainda em desenvolvimento.
+
+Caso dois registros tenham o mesmo celular, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **adicionará o celular apenas ao ultimo registro, ou demais duplicados serão substituidos por "00000000"**.
+
+Por existirem casos em que cadastros de pessoas diferentes que possuem um mesmo número de celular os registros com celular duplicado não são removidos, apenas o celular duplicado é substituído por "00000000".
 
 
 ### Dados já cadastrados
+
+Existem duas vericações quanto a clientes já cadastrados a primeira se o registro de cliente já existe como um colaborador, a segunda se o registro já foi cadastrado pelo OneParams.
+
+#### Cliente já cadastrado como colaborador
+
+Existem alguns casos em que os próprios colaboradores contam na planilha de clientes, então é verificado se existe algum **email ou celular** da planilha já existe como um colaborador na empresa, caso exista, o programa irá gerar um erro, usando a opção [`-E`](Guia_Usuario#--resolve-error-ou--e) o programa **não adicionará o cliente**.
+
+O campo CPF não é verificado se já esta cadastro como colaborador por limitações da API, embora não é permitido ter dois registros com o mesmo CPF mesmo que tipos de cadastros diferentes.
+
+
+#### Cliente já cadastrado pelo OneParams
+
+Caso exista na empresa um cliente com **exatamente o mesmo nome ou email** de um cliente que esta na planilha, o programa irá entender que esse cliente já foi cadastrado pelo OneParams e ao invés de adicionar o cliente novamente o programa irá tentar **atualizar o cadastro do cliente**.
+
+Se não for necessário atualizar os cadastros dos clientes, é possível utilizar a opção [`-S`](Guia_usuario#--skip-ou--s) para pular os cadastros já existentes.
+
+### Problemas conhecidos
+
+#### - API.OCLIFORCOLSUSUARIOPERFIL.CPFEXIST
+Ainda em desenvolvimento.
+
+#### - API.OCLIFORCOLSUSUARIOPERFIL.CELULAREXIST
 Ainda em desenvolvimento.
