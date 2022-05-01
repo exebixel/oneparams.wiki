@@ -142,7 +142,23 @@ Se não for necessário atualizar os cadastros dos clientes, é possível utiliz
 ### Problemas conhecidos
 
 #### - API.OCLIFORCOLSUSUARIOPERFIL.CPFEXIST
-Ainda em desenvolvimento.
+
+Caso a conversão esteja sendo feita em uma empresa que já possui clientes cadastrados, caso já exista um cliente com um CPF que existe na planilha, porém com nome e email diferentes, o OneParams gerará um erro durante a execução da conversão, pois como o nome e o email são diferentes sera identificado como um novo cliente, mas não será possível criar o cadastro pois o CPF já existe.
+
+***Possíveis soluções:*** 
+
+1 - Atualizar o cadastro do cliente no sistema manualmente para coresponder com o cadastro na planilha. 
+
+2 - Retirar o cliente da planilha, pois já estaria cadastrado no sistema.
 
 #### - API.OCLIFORCOLSUSUARIOPERFIL.CELULAREXIST
-Ainda em desenvolvimento.
+
+Esse problema é parecido com o erro [`API.OCLIFORCOLSUSUARIOPERFIL.CPFEXIST`](#--APIOCLIFORCOLSUSUARIOPERFILCPFEXIST), porém o erro é gerado quando o celular já existe na planilha, mas com nome e email diferentes.
+
+Como apenas os campos nome e email são usados para verificar se um cliente já existe ou não no sistema, caso esses dados sejam diferentes entre a planilha e o sistema não sera identificado que o cliente já existe e o OneParams tentará criar um novo cadastro, porem como não é possível ter 2 clientes com o mesmo celular, o OneParams irá gerar um erro durante a execução da conversão.
+
+***Possíveis soluções:***
+
+1 - Atualizar o cadastro do cliente no sistema manualmente para coresponder com o cadastro na planilha.
+
+2 - Retirar o cliente da planilha, pois já estaria cadastrado no sistema.
