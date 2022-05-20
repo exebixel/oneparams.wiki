@@ -9,11 +9,11 @@ Ainda sobre segurança e validação, caso o OneParams encontre algum problema o
 
 O OneParams é dividido em módulos cada modulo é responsável por alterar um cadastro:
 
- - `serv`: altera os cadastros de serviços
- - `cols`: para alterar os cadastros de colaboradores
- - `card`: altera os cadastros de cartões
- - `comm`: adiciona as comissões padrões de cada colaborador (não tem suporte para comissões diferenciadas)
- - `clis`: para alterar os cadastros de clientes (beta - ainda não terminado)
+ - [`serv`](./Serv): altera os cadastros de serviços
+ - [`cols`](./Cols): para alterar os cadastros de colaboradores
+ - [`card`](./Cols): altera os cadastros de cartões
+ - [`comm`](./Comm): adiciona as comissões padrões de cada colaborador (não tem suporte para comissões diferenciadas)
+ - [`clis`](./Clis): para alterar os cadastros de clientes (beta - ainda não terminado)
 
 Também existe o modulo `reset` porem ele é um modulo totalmente a parte, para mais detalhes, [clique aqui](./Password_Reset).
 
@@ -146,7 +146,7 @@ Isso pode ser útil caso o programa seja encerrado por algum motivo e o usuário
 
 A verificação de registros já cadastrados é feita pela coluna `nome` da planilha, caso não seja encontrado na base nenhum registro com o mesmo nome, o OneParams irá criar o registro, se não o registro sera pulado.
 
-***Atenção:*** O parametro `--skip`esta disponível apenas para o modulo de clientes (`clis`), e não deve ser usado junto com o parametro `--reset`.
+***Atenção:*** O parametro `--skip`esta disponível apenas para o modulo de [clientes (`clis`)](./Clis#cliente-já-cadastrado-pelo-oneparams), e não deve ser usado junto com o parametro `--reset`.
 
 
 ## Redirecionar a saída padrão
