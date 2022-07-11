@@ -6,6 +6,7 @@ Você pode conferir a sintaxe básica do OneParams [clicando aqui](./Guia_Usuari
 
 ## Estrutura da planilha
 
+O OneParams irá ler o [arquivo apontado](./Guia_Usuario#worksheet) no comando, e caso tenha mais de uma planilha no arquivo o programa irá procurar por uma planilha com a palavra chave `servico`.
 
 ### Campos lidos da planilha
 
