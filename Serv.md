@@ -35,7 +35,7 @@ Além de mostrar os erros, o programa também mostra alguns avisos, para situaç
 
 ### - Nome
  - NÃO são permitidos nomes de serviços **nulos** ou com **mais de 50 caracteres**.
- - Os nomes dos serviços devem ser únicos, então é permitido nomes de serviços duplicados, caso contrário o programa irá mostrar um erro.
+ - Os nomes dos serviços devem ser únicos, então não é permitido nomes de serviços duplicados, caso contrário o programa irá mostrar um erro.
  Nesses casos em que um nome de serviço esta duplicado, você (usuário) deve resolver o problema, nesses casos conversar com um superior ou o próprio cliente é sempre bom.
 
 ### - Valor de Preço, Comissão e Custo
